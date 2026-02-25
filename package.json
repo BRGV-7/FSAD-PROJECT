@@ -1,0 +1,13 @@
+{
+  "name": "fairflow-workspace",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix carrier run dev",
+    "build": "npm --prefix carrier run build",
+    "lint": "npm --prefix carrier run lint",
+    "preview": "npm --prefix carrier run preview"
+  },
+  "dependencies": {
+    "react-router-dom": "^7.13.1"
+  }
+}
